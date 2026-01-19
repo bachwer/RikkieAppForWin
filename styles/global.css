@@ -1,0 +1,58 @@
+/* ============================
+   GLOBAL STYLE + ANIMATION
+============================ */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+
+    overflow: hidden;
+}
+
+/* Fade animation for page transitions */
+.fade-in {
+    animation: fadeIn 0.4s ease forwards;
+}
+
+.fade-out {
+    animation: fadeOut 0.35s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; transform: translateY(0); }
+    to   { opacity: 0; transform: translateY(15px); }
+}
+
+/* Soft card */
+.card {
+    background: white;
+    border-radius: 22px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.12);
+}
+
+/* Smooth button */
+.button {
+    padding: 10px 25px;
+    
+    font-size: 13px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.button:hover {
+    filter: brightness(1.12);
+}
+
+/* Gradient background for dashboard */
+.gradient-bg {
+    background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+    font-family: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}

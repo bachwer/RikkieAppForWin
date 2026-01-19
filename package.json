@@ -1,0 +1,42 @@
+{
+  "name": "my-electron-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "electron-builder"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^39.2.6",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.example.myapp",
+    "productName": "rikkeieducation1",
+    "files": [
+      "pages/**/*",
+      "server/**/*",
+      "main.js/**/*",
+      "preload.js/**/*",
+      "package.json"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2",
+    "react-router-dom": "^7.12.0",
+    "react-webcam": "^7.2.0",
+    "uuid": "^13.0.0"
+  }
+}
